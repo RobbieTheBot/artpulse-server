@@ -1,0 +1,566 @@
+[
+  {
+    "name": "MoMA – Inside/Out Blog",
+    "category": "Museum",
+    "rss": "https://www.moma.org/explore/inside_out/feed/",
+    "url": "https://www.moma.org/explore/inside_out/"
+  },
+  {
+    "name": "Tate",
+    "category": "Museum",
+    "rss": "https://www.tate.org.uk/feeds/tate-news",
+    "url": "https://www.tate.org.uk/"
+  },
+  {
+    "name": "Guggenheim Museum Blog",
+    "category": "Museum",
+    "rss": "https://www.guggenheim.org/feed/",
+    "url": "https://www.guggenheim.org/"
+  },
+  {
+    "name": "Whitney Museum of American Art",
+    "category": "Museum",
+    "rss": "https://whitney.org/feed",
+    "url": "https://whitney.org/"
+  },
+  {
+    "name": "LACMA – Unframed Blog",
+    "category": "Museum",
+    "rss": "https://unframed.lacma.org/feed",
+    "url": "https://unframed.lacma.org/"
+  },
+  {
+    "name": "Smithsonian Insider – Arts",
+    "category": "Museum",
+    "rss": "https://insider.si.edu/category/arts/feed/",
+    "url": "https://insider.si.edu/"
+  },
+  {
+    "name": "Smithsonian Magazine – Arts & Culture",
+    "category": "Museum",
+    "rss": "https://www.smithsonianmag.com/rss/arts-culture/",
+    "url": "https://www.smithsonianmag.com/arts-culture/"
+  },
+  {
+    "name": "Smithsonian American Art Museum – Eye Level Blog",
+    "category": "Museum",
+    "rss": "https://americanart.si.edu/blog/feed",
+    "url": "https://americanart.si.edu/blog"
+  },
+  {
+    "name": "The Metropolitan Museum of Art – Blogs",
+    "category": "Museum",
+    "rss": "https://www.metmuseum.org/blogs/feed",
+    "url": "https://www.metmuseum.org/blogs"
+  },
+  {
+    "name": "Art Institute of Chicago – Articles",
+    "category": "Museum",
+    "rss": "https://www.artic.edu/articles/feed",
+    "url": "https://www.artic.edu/"
+  },
+  {
+    "name": "Centre Pompidou",
+    "category": "Museum",
+    "rss": "https://www.centrepompidou.fr/feed",
+    "url": "https://www.centrepompidou.fr/en/"
+  },
+  {
+    "name": "SFMOMA",
+    "category": "Museum",
+    "rss": "https://www.sfmoma.org/feed/",
+    "url": "https://www.sfmoma.org/"
+  },
+  {
+    "name": "Walker Art Center – Walker Reader",
+    "category": "Museum",
+    "rss": "https://walkerart.org/magazine/feed",
+    "url": "https://walkerart.org/magazine/"
+  },
+  {
+    "name": "Hammer Museum (UCLA)",
+    "category": "Museum",
+    "rss": "https://hammer.ucla.edu/blog/rss",
+    "url": "https://hammer.ucla.edu/nc/blog"
+  },
+  {
+    "name": "New Museum / Rhizome",
+    "category": "Museum",
+    "rss": "https://rhizome.org/feed/",
+    "url": "https://rhizome.org/"
+  },
+  {
+    "name": "ICA Boston",
+    "category": "Museum",
+    "rss": "https://www.icaboston.org/feed",
+    "url": "https://www.icaboston.org/"
+  },
+  {
+    "name": "ICA London",
+    "category": "Museum",
+    "rss": "https://www.ica.art/feed",
+    "url": "https://www.ica.art/"
+  },
+  {
+    "name": "V&A Blog",
+    "category": "Museum",
+    "rss": "https://www.vam.ac.uk/blog/feed",
+    "url": "https://www.vam.ac.uk/blog"
+  },
+  {
+    "name": "Serpentine Galleries",
+    "category": "Museum",
+    "rss": "https://www.serpentinegalleries.org/feed/",
+    "url": "https://www.serpentinegalleries.org/"
+  },
+  {
+    "name": "Saatchi Gallery",
+    "category": "Museum",
+    "rss": "https://www.saatchigallery.com/feed",
+    "url": "https://www.saatchigallery.com/"
+  },
+  {
+    "name": "Pace Gallery – Journal",
+    "category": "Museum",
+    "rss": "https://www.pacegallery.com/journal/feed/",
+    "url": "https://www.pacegallery.com/journal/"
+  },
+  {
+    "name": "Gagosian – News & Quarterly",
+    "category": "Museum",
+    "rss": "https://gagosian.com/feed/",
+    "url": "https://gagosian.com/news/"
+  },
+  {
+    "name": "Hauser & Wirth",
+    "category": "Museum",
+    "rss": "https://www.hauserwirth.com/feed/",
+    "url": "https://www.hauserwirth.com/news/"
+  },
+  {
+    "name": "David Zwirner – Stories",
+    "category": "Museum",
+    "rss": "https://www.davidzwirner.com/feed",
+    "url": "https://www.davidzwirner.com/stories"
+  },
+  {
+    "name": "Hyperallergic",
+    "category": "Art News & Criticism",
+    "rss": "https://hyperallergic.com/feed/",
+    "url": "https://hyperallergic.com/"
+  },
+  {
+    "name": "Artnet News",
+    "category": "Art News & Criticism",
+    "rss": "https://news.artnet.com/feed",
+    "url": "https://news.artnet.com/"
+  },
+  {
+    "name": "The Art Newspaper",
+    "category": "Art News & Criticism",
+    "rss": "https://www.theartnewspaper.com/feed",
+    "url": "https://www.theartnewspaper.com/"
+  },
+  {
+    "name": "ARTnews",
+    "category": "Art News & Criticism",
+    "rss": "https://www.artnews.com/feed/",
+    "url": "https://www.artnews.com/"
+  },
+  {
+    "name": "Art in America (via ARTnews)",
+    "category": "Art News & Criticism",
+    "rss": "https://www.artnews.com/c/art-in-america/feed/",
+    "url": "https://www.artnews.com/c/art-in-america/"
+  },
+  {
+    "name": "Artforum",
+    "category": "Art News & Criticism",
+    "rss": "https://www.artforum.com/feed/",
+    "url": "https://www.artforum.com/"
+  },
+  {
+    "name": "Frieze Magazine",
+    "category": "Art News & Criticism",
+    "rss": "https://www.frieze.com/feed",
+    "url": "https://www.frieze.com/"
+  },
+  {
+    "name": "Apollo – The International Art Magazine",
+    "category": "Art News & Criticism",
+    "rss": "https://apollo-magazine.com/feed/",
+    "url": "https://apollo-magazine.com/"
+  },
+  {
+    "name": "Blouin Artinfo",
+    "category": "Art News & Criticism",
+    "rss": "https://www.blouinartinfo.com/artinfo-rss-feeds",
+    "url": "https://www.blouinartinfo.com/"
+  },
+  {
+    "name": "Whitehot Magazine of Contemporary Art",
+    "category": "Art News & Criticism",
+    "rss": "https://whitehotmagazine.com/feed",
+    "url": "https://whitehotmagazine.com/"
+  },
+  {
+    "name": "Colossal",
+    "category": "Art News & Criticism",
+    "rss": "https://www.thisiscolossal.com/feed/",
+    "url": "https://www.thisiscolossal.com/"
+  },
+  {
+    "name": "It's Nice That",
+    "category": "Art News & Criticism",
+    "rss": "https://www.itsnicethat.com/feed/rss",
+    "url": "https://www.itsnicethat.com/"
+  },
+  {
+    "name": "Designboom",
+    "category": "Art News & Criticism",
+    "rss": "https://www.designboom.com/feed/",
+    "url": "https://www.designboom.com/"
+  },
+  {
+    "name": "Ocula Magazine",
+    "category": "Art News & Criticism",
+    "rss": "https://ocula.com/magazine/feed/",
+    "url": "https://ocula.com/magazine/"
+  },
+  {
+    "name": "ArtsJournal – Daily Arts News",
+    "category": "Art News & Criticism",
+    "rss": "https://www.artsjournal.com/feed",
+    "url": "https://www.artsjournal.com/"
+  },
+  {
+    "name": "Artdaily",
+    "category": "Art News & Criticism",
+    "rss": "https://artdaily.com/rss.asp",
+    "url": "https://artdaily.com/"
+  },
+  {
+    "name": "Artillery Magazine (LA)",
+    "category": "Art News & Criticism",
+    "rss": "https://artillerymag.com/feed/",
+    "url": "https://artillerymag.com/"
+  },
+  {
+    "name": "Contemporary Art Daily",
+    "category": "Art News & Criticism",
+    "rss": "https://www.contemporaryartdaily.com/feed/",
+    "url": "https://www.contemporaryartdaily.com/"
+  },
+  {
+    "name": "Juxtapoz",
+    "category": "Visionary / New Contemporary / Pop Surrealism",
+    "rss": "https://www.juxtapoz.com/news/?format=feed&type=rss",
+    "url": "https://www.juxtapoz.com/"
+  },
+  {
+    "name": "Hi-Fructose Magazine",
+    "category": "Visionary / New Contemporary / Pop Surrealism",
+    "rss": "https://hifructose.com/feed/",
+    "url": "https://hifructose.com/"
+  },
+  {
+    "name": "Raw Vision – Outsider & Visionary Art",
+    "category": "Visionary / New Contemporary / Pop Surrealism",
+    "rss": "https://rawvision.com/blogs/articles.atom",
+    "url": "https://rawvision.com/"
+  },
+  {
+    "name": "Beautiful Bizarre Magazine",
+    "category": "Visionary / New Contemporary / Pop Surrealism",
+    "rss": "https://beautifulbizarre.net/feed/",
+    "url": "https://beautifulbizarre.net/"
+  },
+  {
+    "name": "Supersonic Art",
+    "category": "Visionary / New Contemporary / Pop Surrealism",
+    "rss": "https://www.supersonicart.com/blog?format=rss",
+    "url": "https://www.supersonicart.com/"
+  },
+  {
+    "name": "Arrested Motion",
+    "category": "Visionary / New Contemporary / Pop Surrealism",
+    "rss": "https://arrestedmotion.com/feed/",
+    "url": "https://arrestedmotion.com/"
+  },
+  {
+    "name": "Spoke Art Blog",
+    "category": "Visionary / New Contemporary / Pop Surrealism",
+    "rss": "https://spoke-art.com/blogs/news.atom",
+    "url": "https://spoke-art.com/"
+  },
+  {
+    "name": "Smithsonian Magazine – Science & Nature",
+    "category": "Nature / Wildlife / Eco Art",
+    "rss": "https://www.smithsonianmag.com/rss/science-nature/",
+    "url": "https://www.smithsonianmag.com/science-nature/"
+  },
+  {
+    "name": "Smithsonian Insider – Science & Nature",
+    "category": "Nature / Wildlife / Eco Art",
+    "rss": "https://insider.si.edu/category/science-nature/feed/",
+    "url": "https://insider.si.edu/category/science-nature/"
+  },
+  {
+    "name": "Smithsonian Insider – Animals",
+    "category": "Nature / Wildlife / Eco Art",
+    "rss": "https://insider.si.edu/category/science-nature/animals/feed/",
+    "url": "https://insider.si.edu/category/science-nature/animals/"
+  },
+  {
+    "name": "High Country News – Environment & West",
+    "category": "Nature / Wildlife / Eco Art",
+    "rss": "https://www.hcn.org/feed",
+    "url": "https://www.hcn.org/"
+  },
+  {
+    "name": "JSTOR Daily – Arts & Culture",
+    "category": "Nature / Wildlife / Eco Art",
+    "rss": "https://daily.jstor.org/category/arts/feed/",
+    "url": "https://daily.jstor.org/category/arts/"
+  },
+  {
+    "name": "e-flux – Journal",
+    "category": "Academic / Theory",
+    "rss": "https://www.e-flux.com/journal/feed/",
+    "url": "https://www.e-flux.com/journal"
+  },
+  {
+    "name": "e-flux – Announcements",
+    "category": "Academic / Theory",
+    "rss": "https://www.e-flux.com/announcements/feed/",
+    "url": "https://www.e-flux.com/"
+  },
+  {
+    "name": "JSTOR Daily – Main Feed",
+    "category": "Academic / Theory",
+    "rss": "https://daily.jstor.org/feed/",
+    "url": "https://daily.jstor.org/"
+  },
+  {
+    "name": "Afterall Journal",
+    "category": "Academic / Theory",
+    "rss": "https://www.afterall.org/feed/",
+    "url": "https://www.afterall.org/"
+  },
+  {
+    "name": "Rhizome Editorial",
+    "category": "Academic / Theory",
+    "rss": "https://rhizome.org/editorial/feed/",
+    "url": "https://rhizome.org/editorial/"
+  },
+  {
+    "name": "First American Art Magazine",
+    "category": "Indigenous Art",
+    "rss": "https://firstamerican.art/feed/",
+    "url": "https://firstamerican.art/"
+  },
+  {
+    "name": "Eiteljorg Museum Blog",
+    "category": "Indigenous Art",
+    "rss": "https://eiteljorg.org/feed/",
+    "url": "https://eiteljorg.org/"
+  },
+  {
+    "name": "Heard Museum",
+    "category": "Indigenous Art",
+    "rss": "https://heard.org/feed/",
+    "url": "https://heard.org/"
+  },
+  {
+    "name": "High Country News – Indigenous Affairs",
+    "category": "Indigenous Art",
+    "rss": "https://www.hcn.org/topics/indigenous-affairs/feed",
+    "url": "https://www.hcn.org/topics/indigenous-affairs/"
+  },
+  {
+    "name": "Art Basel – Stories",
+    "category": "Art Fairs",
+    "rss": "https://www.artbasel.com/stories/feed",
+    "url": "https://www.artbasel.com/stories"
+  },
+  {
+    "name": "Frieze – Fair & Magazine News",
+    "category": "Art Fairs",
+    "rss": "https://www.frieze.com/feed",
+    "url": "https://www.frieze.com/"
+  },
+  {
+    "name": "NADA – New Art Dealers Alliance",
+    "category": "Art Fairs",
+    "rss": "https://www.newartdealers.org/feed",
+    "url": "https://www.newartdealers.org/"
+  },
+  {
+    "name": "Expo Chicago",
+    "category": "Art Fairs",
+    "rss": "https://expochicago.com/feed/",
+    "url": "https://expochicago.com/"
+  },
+  {
+    "name": "Artnet News – Fairs Coverage",
+    "category": "Art Fairs",
+    "rss": "https://news.artnet.com/fair/feed",
+    "url": "https://news.artnet.com/fair"
+  },
+  {
+    "name": "Sotheby's – Stories & Magazine",
+    "category": "Market / Collector Intel",
+    "rss": "https://www.sothebys.com/en/feed",
+    "url": "https://www.sothebys.com/en/articles"
+  },
+  {
+    "name": "Christie's – Stories",
+    "category": "Market / Collector Intel",
+    "rss": "https://www.christies.com/features/feed",
+    "url": "https://www.christies.com/features"
+  },
+  {
+    "name": "Phillips – Editorial",
+    "category": "Market / Collector Intel",
+    "rss": "https://www.phillips.com/feed",
+    "url": "https://www.phillips.com/"
+  },
+  {
+    "name": "Bonhams – Stories",
+    "category": "Market / Collector Intel",
+    "rss": "https://www.bonhams.com/feed/",
+    "url": "https://www.bonhams.com/stories/"
+  },
+  {
+    "name": "ArtTactic",
+    "category": "Market / Collector Intel",
+    "rss": "https://arttactic.com/feed/",
+    "url": "https://arttactic.com/"
+  },
+  {
+    "name": "Artprice / Artmarket News",
+    "category": "Market / Collector Intel",
+    "rss": "https://www.artprice.com/rss",
+    "url": "https://www.artprice.com/"
+  },
+  {
+    "name": "Observer – Arts",
+    "category": "Market / Collector Intel",
+    "rss": "https://observer.com/section/arts/feed/",
+    "url": "https://observer.com/section/arts/"
+  },
+  {
+    "name": "Artnet News – Market",
+    "category": "Market / Collector Intel",
+    "rss": "https://news.artnet.com/market/feed",
+    "url": "https://news.artnet.com/market"
+  },
+  {
+    "name": "Saatchi Art – Canvas Blog",
+    "category": "Social / Emerging",
+    "rss": "https://canvas.saatchiart.com/feed/",
+    "url": "https://canvas.saatchiart.com/"
+  },
+  {
+    "name": "Artsy – Editorial",
+    "category": "Social / Emerging",
+    "rss": "https://www.artsy.net/rss/news",
+    "url": "https://www.artsy.net/"
+  },
+  {
+    "name": "Artspace Magazine",
+    "category": "Social / Emerging",
+    "rss": "https://www.artspace.com/magazine/rss",
+    "url": "https://www.artspace.com/magazine"
+  },
+  {
+    "name": "Booooooom",
+    "category": "Social / Emerging",
+    "rss": "https://www.booooooom.com/feed/",
+    "url": "https://www.booooooom.com/"
+  },
+  {
+    "name": "Creative Boom",
+    "category": "Social / Emerging",
+    "rss": "https://www.creativeboom.com/feed/",
+    "url": "https://www.creativeboom.com/"
+  },
+  {
+    "name": "Widewalls",
+    "category": "Social / Emerging",
+    "rss": "https://www.widewalls.ch/feed/",
+    "url": "https://www.widewalls.ch/"
+  },
+  {
+    "name": "Art21 Magazine",
+    "category": "Social / Emerging",
+    "rss": "https://magazine.art21.org/feed/",
+    "url": "https://magazine.art21.org/"
+  },
+  {
+    "name": "Paddle8 / Vast – Emerging Art Marketplace",
+    "category": "Social / Emerging",
+    "rss": "https://paddle8.com/feed/",
+    "url": "https://paddle8.com/"
+  },
+  {
+    "name": "Seattle Art Museum – SAM Stories",
+    "category": "Regional – Pacific Northwest",
+    "rss": "https://samblog.seattleartmuseum.org/feed/",
+    "url": "https://samblog.seattleartmuseum.org/"
+  },
+  {
+    "name": "The Stranger – Arts (Seattle)",
+    "category": "Regional – Pacific Northwest",
+    "rss": "https://www.thestranger.com/seattle/rss-feed",
+    "url": "https://www.thestranger.com/arts"
+  },
+  {
+    "name": "Crosscut – Arts & Culture (Seattle/PNW)",
+    "category": "Regional – Pacific Northwest",
+    "rss": "https://crosscut.com/feed",
+    "url": "https://crosscut.com/arts"
+  },
+  {
+    "name": "Oregon ArtsWatch",
+    "category": "Regional – Pacific Northwest",
+    "rss": "https://www.orartswatch.org/feed/",
+    "url": "https://www.orartswatch.org/"
+  },
+  {
+    "name": "Glasstire – Texas / Southwest Art",
+    "category": "Regional – Southwest",
+    "rss": "https://glasstire.com/feed/",
+    "url": "https://glasstire.com/"
+  },
+  {
+    "name": "New Mexico Arts – NMAC",
+    "category": "Regional – Southwest",
+    "rss": "https://www.nmarts.org/feed/",
+    "url": "https://www.nmarts.org/"
+  },
+  {
+    "name": "Southwest Contemporary",
+    "category": "Regional – Southwest",
+    "rss": "https://southwestcontemporary.com/feed/",
+    "url": "https://southwestcontemporary.com/"
+  },
+  {
+    "name": "Canadian Art Magazine",
+    "category": "Regional – Canada",
+    "rss": "https://canadianart.ca/feed/",
+    "url": "https://canadianart.ca/"
+  },
+  {
+    "name": "Stir – Vancouver Arts & Culture",
+    "category": "Regional – Canada",
+    "rss": "https://www.createastir.ca/feed",
+    "url": "https://www.createastir.ca/"
+  },
+  {
+    "name": "C Magazine – Contemporary Art & Criticism (Canada)",
+    "category": "Regional – Canada",
+    "rss": "https://cmagazine.com/feed/",
+    "url": "https://cmagazine.com/"
+  }
+]
